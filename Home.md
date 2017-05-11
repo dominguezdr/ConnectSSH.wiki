@@ -8,4 +8,4 @@ Step 2: Take note of destination IP with the "ifconfig" command.
 
 Step 3: Add the desired user to local machine with the "sudo adduser [username]" command.
 
-Step 4: Connect via PuTTy or Ubuntu by entering the destination IP and password: ssh "username@ip-address".
+Step 4: Connect via PuTTy or Ubuntu by entering the destination IP and login: ssh "username@ip-address".
