@@ -1,0 +1,1 @@
+![](http://vignette2.wikia.nocookie.net/tmnt/images/f/f1/New-Images-penguins-of-madagascar-23290189-2000-1271.jpg)
