@@ -2,10 +2,12 @@
 
 ***
 
-Step 1: Install SSH with the command "sudo apt-get install ssh"
+Step 1: Install SSH-SERVER with the command "sudo apt-get install openssh-server". 
 
-Step 2: Take note of destination IP with the "ifconfig" command.
+Step 2: Edit permissions, forward ports, add splash-screens and specific configurations with the "sudo gedit /etc/ssh/sshd_config" command. For more information run the "man sshd_config" command. 
 
-Step 3: Add the desired user to local machine with the "sudo adduser [username]" command.
+Step 3: Take note of destination IP with the "ifconfig" command.
 
-Step 4: Connect via PuTTy or Ubuntu by entering the destination IP and login "ssh [username]@[ip-address]".
+Step 4: Add the desired user to local machine with the "sudo adduser [username]" command.
+
+Step 5: Connect via PuTTy or Ubuntu by entering the destination IP and login "ssh [username]@[ip-address]".
