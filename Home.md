@@ -6,7 +6,7 @@ Step 1: Install SSH-SERVER on the destination machine with the command "sudo apt
 
 Step 2: Edit permissions, forward ports, add splash-screens, and specific configurations with the "sudo gedit /etc/ssh/sshd_config" command, for more information run the "man sshd_config" command. 
 
-Step 3: After editing the /etc/ssh/sshd_config file, save and restart the sshd server by using the "sudo systemctl restart sshd.service" command.
+Step 3: After editing the /etc/ssh/sshd_config file, save, and restart the sshd server by using the "sudo systemctl restart sshd.service" command.
 
 Step 4: Take note of destination IP with "ifconfig" and add the desired user to destination machine with the "sudo adduser [username]" command.
 
