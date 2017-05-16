@@ -2,7 +2,7 @@
 
 ***
 
-Step 1: Install SSH-SERVER with the command "sudo apt-get install openssh-server". 
+Step 1: Install SSH-SERVER on the destination machine with the command "sudo apt-get install openssh-server". 
 
 Step 2: Edit permissions, forward ports, add splash-screens and specific configurations with the "sudo gedit /etc/ssh/sshd_config" command. For more information run the "man sshd_config" command. 
 
