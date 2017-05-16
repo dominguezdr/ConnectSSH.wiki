@@ -8,6 +8,6 @@ Step 2: Edit permissions, forward ports, add splash-screens and specific configu
 
 Step 3: Take note of destination IP with the "ifconfig" command.
 
-Step 4: Add the desired user to local machine with the "sudo adduser [username]" command.
+Step 4: Add the desired user to destination machine with the "sudo adduser [username]" command.
 
 Step 5: Connect via PuTTy or Ubuntu by entering the destination IP and login "ssh [username]@[ip-address]".
