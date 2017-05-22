@@ -10,4 +10,4 @@ Step 3: After editing the sshd_config, save, and restart by runing the "sudo sys
 
 Step 4: Take note of destination IP with the "ifconfig" command and add the user and password to the destination machine with "sudo adduser [username]".
 
-Step 5: Finally, to connect in Windows via PuTTy, enter the destination IP and login info. Alternatively, in Ubuntu open terminal and run "ssh [username]@[ip-address]" and enter password when prompted. 
+Step 5: Finally, to connect in Windows, open PuTTy and enter the destination IP and login info when prompted. Alternatively, in Ubuntu open terminal and run "ssh [username]@[ip-address]". 
